@@ -1,3 +1,3 @@
 Welcome to the dibujo wiki!
-Instalation
+# Instalation
 npm install dibujo
